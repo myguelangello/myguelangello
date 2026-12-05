@@ -31,7 +31,7 @@
 ## ⚙️ &nbsp;GitHub Analytics
 
 <p align="left">
-<img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myguelangello&layout=compact&theme=vision-friendly-dark" alt="myguelangello's most languages"/>
+<img width="530em" src="./profile/top-langs.svg" alt="myguelangello's most used languages"/>
 </p>
 
 <br><br>
