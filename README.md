@@ -6,7 +6,7 @@
 - 💞️ I can contribute as a back-end, front-end or fullstack developer
 - 🌱 I'm currently studying Node.js and ReactJS
 - 📫 How to contact me 
-     - Email: myguelangello@alu.ufc.br 
+     - Email: myguelangello624@gmail.com 
      - LinkedIn: https://www.linkedin.com/in/myguelangello
 
 <br><br>
