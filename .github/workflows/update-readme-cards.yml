@@ -23,7 +23,9 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=vision-friendly-dark
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # GH_STATS_TOKEN: PAT classic com escopos repo + read:user (inclui repositórios privados).
+          # Sem ele, cai no GITHUB_TOKEN e conta só os públicos.
+          token: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
       - name: Commit card
