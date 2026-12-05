@@ -45,7 +45,7 @@
      <a href="https://instagram.com/_myguel" target="_blank">
       <img align="center" src="https://img.shields.io/badge/-_myguel-05122A?style=for-the-badge&logo=instagram" alt="instagram"/>
      </a> 
-      <img align="center" src="https://img.shields.io/badge/-myguelangello@alu.ufc.br-05122A?style=for-the-badge&logo=gmail" alt="gmail" />
+      <img align="center" src="https://img.shields.io/badge/-myguelangello624@gmail.com-05122A?style=for-the-badge&logo=gmail" alt="gmail" />
 </p>
 
 
